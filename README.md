@@ -14,7 +14,7 @@ The goal of this project is not just to train models, but to understand **why di
 
 ANN is the basic form of a neural network.
 
-It consists mainly of:
+It consists main of:
 
 ```text
 Input Layer
